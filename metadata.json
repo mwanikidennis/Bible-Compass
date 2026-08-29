@@ -1,0 +1,6 @@
+{
+  "name": "OmniStudy",
+  "description": "Smart AI Study Companion with neural synthesis, live voice discussions, grounded research, visual studio with Veo animation and text-to-speech.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
